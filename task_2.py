@@ -1,3 +1,4 @@
+#  Detect Cycle Without Extra Space 
 def find_cycle(ls):
     slow = 0
     fast = 0
@@ -20,5 +21,5 @@ def find_cycle(ls):
         return "Invalid input: element points outside list"
 
 
-ls = [1, 3, 0, 4, 2]
+ls = [1, 2,3,4]
 print(find_cycle(ls))

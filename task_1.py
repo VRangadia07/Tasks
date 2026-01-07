@@ -1,3 +1,4 @@
+# Custom Iterator Without Using yield
 class Fibonacci:
     def __init__(self, n):
         self.n = n
@@ -24,7 +25,7 @@ class Fibonacci:
 fib = Fibonacci(8)
 
 for num in fib:
-    print(num)
+    print(num, end=" ")
 
         
         

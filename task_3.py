@@ -1,3 +1,4 @@
+# Group Words by Pattern Two words follow the same pattern if the relative character mapping is the same.
 def pattern_by_group(words):
     pattern_map = {}
     
